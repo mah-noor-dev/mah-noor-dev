@@ -13,7 +13,7 @@
 
 ## Profile
 
-Computer Science undergraduate (6th semester, CGPA 3.98/4.00) at COMSATS University Islamabad, Sahiwal Campus. I build full-stack web applications on the MERN stack and cross-platform mobile apps in Flutter, with a growing focus on applied machine learning and computer vision.
+Computer Science undergraduate (7th semester) at COMSATS University Islamabad, Sahiwal Campus. I build full-stack web applications on the MERN stack and cross-platform mobile apps in Flutter, with a growing focus on applied machine learning and computer vision.
 
 <br>
 
